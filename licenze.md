@@ -24,7 +24,7 @@ GlicoPress utilizza le seguenti librerie software e risorse grafiche. Alcune ico
 *   Device-floppy (ic_backup)
 *   ban (ic_ban)
 *   Calendar-check (ic_calendar_check)
-*   calendar_edit (ic_calendar_edit - modificata)
+*   calendar_search (ic_calendar_edit - modificata)
 *   Calendar-plus (ic_calendar_plus)
 *   Calendar-search (ic_calendar_search)
 *   Calendar-week (ic_calendario)
