@@ -24,21 +24,21 @@ GlicoPress utilizza le seguenti librerie software e risorse grafiche. Alcune ico
 *   Device-floppy (ic_backup)
 *   ban (ic_ban)
 *   Calendar-check (ic_calendar_check)
-*   calendar_edit (ic_calendar_edit)
+*   calendar_edit (ic_calendar_edit - modificata)
 *   Calendar-plus (ic_calendar_plus)
 *   Calendar-search (ic_calendar_search)
 *   Calendar-week (ic_calendario)
-*   Chart-histogram (ic_chart)
-*   Circle-chevron-left (ic_chevron_left - modificata)
-*   Circle-chevron-right (ic_chevron_right - modificata)
+*   chart-bar-popular (ic_chart)
+*   chevron-left (ic_chevron_left)
+*   chevron-right (ic_chevron_right)
 *   clock (ic_clock)
 *   Clock-edit (ic_clock_edit)
 *   Clock-plus (ic_clock_plus)
 *   Clock-search (ic_clock_search)
 *   Cloud-download (ic_cloud_download)
 *   Cloud-upload (ic_cloud_upload)
-*   trash (ic_delete)
 *   contract (ic_contract)
+*   trash (ic_delete)
 *   User-edit (ic_edit_user)
 *   File-type-pdf (ic_export)
 *   droplet (ic_glicemia)
@@ -46,8 +46,6 @@ GlicoPress utilizza le seguenti librerie software e risorse grafiche. Alcune ico
 *   heart (ic_heart)
 *   Info-triangle (ic_info_triangle)
 *   Checkup-list (ic_list)
-*   Color-picker (ic_matita)
-*   plus_circle_icon_211763 (ic_plus)
 *   edit (ic_menu_edit)
 *   heartbeat (ic_pressionet)
 *   Heart-plus (ic_pressure_plus - modificata)
@@ -55,8 +53,8 @@ GlicoPress utilizza le seguenti librerie software e risorse grafiche. Alcune ico
 *   user (ic_user)
 *   User-x (ic_user_delete)
 *   User-plus (ic_user_plus)
-*   clipboard-check (ic_check)
-*   door-enter (ic_door - modificata) 
+*   file-text-shield (ic_privacy)
+*   folder-search (ic_folder)
 
 ### Icon-Icons (e autori vari)
 *   **Licenza**: CC BY 4.0, MIT o ISC License (come specificato per singola icona)
@@ -64,32 +62,33 @@ GlicoPress utilizza le seguenti librerie software e risorse grafiche. Alcune ico
     *   [MIT License](https://opensource.org/license/MIT)
     *   [ISC License](https://opensource.org/license/ISC)
 *   **Sito**: [icon-icons.com](https://icon-icons.com/it/)
-*   **Autori**: Lucide Contributors, Flowbite, Tabler, SimpleIcon, CoreUI, Radix UI, Microsoft, Picol, Yannick
+*   **Autori**: Lucide Contributors, Flowbite, Tabler, Microsoft
 
 *Icone utilizzate (Nome originale / Nome modificato):*
 *   401983_calendar_range_v463ca3022a (ic_calendar_range) - ISC License
 *   404812_share_nodes_v4a9180c84e (ic_condividi) - MIT License
 *   151231_license_v48b185fd6c (ic_license) - MIT License
-*   link-symbol-of-two-chains-links-linked_icon-icons.com_56928 (ic_link) - [Di SimpleIcon  CC BY 4.0](https://icon-icons.com/icon/link-symbol-of-two-chains-links-linked/56928?ii_item_modal=1&ii_modal_origin=%2Fsearch%3Fq%3Dlink)
-*   moon_icon_144203 (ic_moon) - [Di CoreUI  CC BY 4.0](https://icon-icons.com/it/icona/luna/144203?ii_item_modal=1&ii_modal_origin=%2Fit%2Fsearch%3Fq%3Dmoon)
-*   404098_switch_vaf86c9e009 (ic_off - modificata) - MIT License
-*   404098_switch_vaf86c9e009 (ic_on - modificata) - MIT License
 *   399563_toggle_multiple_regular_v7db0a0b02b (ic_on_off) - MIT License
-*   data-privacy_icon-icons.com_71694 (ic_privacy) - [Di Picol CC BY 4.0](https://icon-icons.com/icon/data-privacy/71694?ii_item_modal=1&ii_modal_origin=%2Fsearch%3Fq%3DPrivacy)
-*   clear-sun_icon-icons.com_54320 (ic_sun) - [Di Yannick CC BY 4.0](https://icon-icons.com/icon/clear-sun-weather/54320?ii_item_modal=1&ii_modal_origin=%2Fsearch%3Fq%3Dsun)
 
-### FreeIcon
-*   **Condizioni d'uso**: Licenza gratuita di FreeIcon.com. Utilizzo personale e commerciale consentito, con possibilità di modifica. Attribuzione facoltativa e non obbligatoria. Si applicano le restrizioni previste dall'Accordo di licenza.
-*   **Licenza**:  [Termini di utilizzo delle icone](https://freeicon.com/it/license-agreement)
-*   **Sito**: [freeicon.com](https://freeicon.com/it/)
-*   **Autori**: Dave Gandy, Icon Market, BoldPath
+### SVGRepo
+*   **Licenza**: CC BY 4.0, MIT o PD License (come specificato per singola icona)
+    *   [Creative Commons BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it)
+    *   [MIT License](https://opensource.org/license/MIT)
+    *   [Public Domain (PD)](https://creativecommons.org/publicdomain/mark/1.0/)
+*   **Sito**: [svgrepo.com](https://www.svgrepo.com)
+*   **Autori**: Dariush Habibpour, Ankush Syal, jtblabs, Dazzle UI, Icooon Mono, Tienda Nube, bypeople, Gabriele Malaspina, IonutNeagu
 
 *Icone utilizzate (Nome originale / Nome modificato):*
-*   cutlery (ic_cutlery) - Di BoldPath 
-*   email (ic_email) - Di Dave Gandy 
-*   folder (ic_folder) - Di Dave Gandy 
-*   list (ic_momenti) -   Di Dave Gandy 
-*   medicine (ic_terapia - modificata) - Di Icon Market 
+*   enter-svgrepo-com (ic_door) - PD License - Di Dariush Habibpour
+*   link-2-svgrepo-com (ic_link) - CC BY 4.0 - Di Ankush Syal
+*   list-schedule-svgrepo-com (ic_momenti) - MIT License - Di jtblabs
+*   mail-svgrepo-com (ic_email) - CC BY 4.0 - Di Dazzle UI
+*   medicine-9-svgrepo-com (ic_terapia) - MIT License - Di Icooon Mono
+*   pencil-svgrepo-com (ic_matita) - MIT License - Di Tienda Nube
+*   plus-circle-1427-svgrepo-com (ic_plus) - PD License - Di bypeople
+*   toggle-on-3-svgrepo-com (ic_off - modificata) - PD License - Di Gabriele Malaspina
+*   toggle-on-3-svgrepo-com (ic_on - modificata) - PD License - Di Gabriele Malaspina
+*   moon-svgrepo-com (ic_moon) - PD License - Di IonutNeagu
 
 ---
 
