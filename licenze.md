@@ -72,7 +72,7 @@ GlicoPress utilizza le seguenti librerie software e risorse grafiche. Alcune ico
 
 ### SVGRepo
 *   **Licenza**: CC BY 4.0, MIT o PD License (come specificato per singola icona)
-    *   [Creative Commons BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it)
+    *   [CC Attribution License](https://www.svgrepo.com/page/licensing/#CC%20Attribution)
     *   [MIT License](https://opensource.org/license/MIT)
     *   [Public Domain (PD)](https://creativecommons.org/publicdomain/mark/1.0/)
 *   **Sito**: [svgrepo.com](https://www.svgrepo.com)
@@ -80,7 +80,7 @@ GlicoPress utilizza le seguenti librerie software e risorse grafiche. Alcune ico
 
 *Icone utilizzate (Nome originale / Nome modificato):*
 *   enter-svgrepo-com (ic_door) - PD License - Di Dariush Habibpour
-*   link-2-svgrepo-com (ic_link) - CC BY 4.0 - Di Ankush Syal
+*   link-2-svgrepo-com (ic_link) - CC Attribution License - Di Ankush Syal
 *   list-schedule-svgrepo-com (ic_momenti) - MIT License - Di jtblabs
 *   mail-svgrepo-com (ic_email) - CC BY 4.0 - Di Dazzle UI
 *   medicine-9-svgrepo-com (ic_terapia) - MIT License - Di Icooon Mono
