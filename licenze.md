@@ -24,7 +24,7 @@ GlicoPress utilizza le seguenti librerie software e risorse grafiche. Alcune ico
 *   Device-floppy (ic_backup)
 *   ban (ic_ban)
 *   Calendar-check (ic_calendar_check)
-*   calendar_search (ic_calendar_edit - modificata)
+*   calendar_search (ic_calendar_edit - **modificata**)
 *   Calendar-plus (ic_calendar_plus)
 *   Calendar-search (ic_calendar_search)
 *   Calendar-week (ic_calendario)
@@ -48,7 +48,7 @@ GlicoPress utilizza le seguenti librerie software e risorse grafiche. Alcune ico
 *   Checkup-list (ic_list)
 *   edit (ic_menu_edit)
 *   heartbeat (ic_pressionet)
-*   Heart-plus (ic_pressure_plus - modificata)
+*   Heart-plus (ic_pressure_plus - **modificata**)
 *   refresh (ic_refresh)
 *   user (ic_user)
 *   User-x (ic_user_delete)
@@ -71,10 +71,10 @@ GlicoPress utilizza le seguenti librerie software e risorse grafiche. Alcune ico
 *   399563_toggle_multiple_regular_v7db0a0b02b (ic_on_off) - MIT License
 
 ### SVGRepo
-*   **Licenza**: CC BY 4.0, MIT o PD License (come specificato per singola icona)
+*   **Licenza**: CC Attribution License, MIT o PD License (come specificato per singola icona)
     *   [CC Attribution License](https://www.svgrepo.com/page/licensing/#CC%20Attribution)
-    *   [MIT License](https://opensource.org/license/MIT)
-    *   [Public Domain (PD)](https://creativecommons.org/publicdomain/mark/1.0/)
+    *   [MIT License](https://www.svgrepo.com/page/licensing/#MIT)
+    *   [Public Domain (PD)](https://www.svgrepo.com/page/licensing/#PD)
 *   **Sito**: [svgrepo.com](https://www.svgrepo.com)
 *   **Autori**: Dariush Habibpour, Ankush Syal, jtblabs, Dazzle UI, Icooon Mono, Tienda Nube, bypeople, Gabriele Malaspina, IonutNeagu
 
@@ -82,12 +82,12 @@ GlicoPress utilizza le seguenti librerie software e risorse grafiche. Alcune ico
 *   enter-svgrepo-com (ic_door) - PD License - Di Dariush Habibpour
 *   link-2-svgrepo-com (ic_link) - CC Attribution License - Di Ankush Syal
 *   list-schedule-svgrepo-com (ic_momenti) - MIT License - Di jtblabs
-*   mail-svgrepo-com (ic_email) - CC BY 4.0 - Di Dazzle UI
+*   mail-svgrepo-com (ic_email) - CC Attribution License - Di Dazzle UI
 *   medicine-9-svgrepo-com (ic_terapia) - MIT License - Di Icooon Mono
 *   pencil-svgrepo-com (ic_matita) - MIT License - Di Tienda Nube
 *   plus-circle-1427-svgrepo-com (ic_plus) - PD License - Di bypeople
-*   toggle-on-3-svgrepo-com (ic_off - modificata) - PD License - Di Gabriele Malaspina
-*   toggle-on-3-svgrepo-com (ic_on - modificata) - PD License - Di Gabriele Malaspina
+*   toggle-on-3-svgrepo-com (ic_off - **modificata**) - PD License - Di Gabriele Malaspina
+*   toggle-on-3-svgrepo-com (ic_on - **modificata**) - PD License - Di Gabriele Malaspina
 *   moon-svgrepo-com (ic_moon) - PD License - Di IonutNeagu
 
 ---
