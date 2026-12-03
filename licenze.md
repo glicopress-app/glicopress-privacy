@@ -56,7 +56,7 @@ GlicoPress utilizza le seguenti librerie software e risorse grafiche. Alcune ico
 *   file-text-shield (ic_privacy)
 *   folder-search (ic_folder)
 
-### Icon-Icons (e autori vari)
+### Icon-Icons 
 *   **Licenza**: CC BY 4.0, MIT o ISC License (come specificato per singola icona)
     *   [Creative Commons BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it)
     *   [MIT License](https://opensource.org/license/MIT)
